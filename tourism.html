@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOURISM CONNECT - Tanzania Tour Company</title>
+    <link rel="stylesheet" href="tourism.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">TOURISM CONNECT</div>
+            <div class="nav-progress">
+                <span class="progress-item active" id="progress-home">1. Home</span>
+                <span class="progress-item" id="progress-destination">2. Destination</span>
+                <span class="progress-item" id="progress-hotel">3. Hotels</span>
+                <span class="progress-item" id="progress-service">4. Services</span>
+                <span class="progress-item" id="progress-budget">5. Budget</span>
+                <span class="progress-item" id="progress-book">6. Book</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- HOME FRAGMENT -->
+        <div class="fragment" id="home">
+            <div class="hero-section">
+                <h1>Welcome to TOURISM CONNECT</h1>
+                <p class="subtitle">Discover the Magic of Tanzania</p>
+            </div>
+
+            <div class="overview-section">
+                <h2>Plan Your Perfect Tour</h2>
+                <p class="description">Our tour guide will help you explore the most beautiful destinations, find the best hotels, and customize your experience based on your budget.</p>
+                
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Choose Destination</h3>
+                        <p>Select from Tanzania's most famous tourist sites including Kilimanjaro, Serengeti, Zanzibar, and more.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Find Hotels</h3>
+                        <p>Browse and filter hotels by your budget. Check ratings, services, and contact information.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Select Services</h3>
+                        <p>Choose from Low, Mid-range, or Luxury tour packages with exclusive services.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h3>Set Budget</h3>
+                        <p>Enter travel details and calculate your total budget based on people and nights.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">5</div>
+                        <h3>Complete Booking</h3>
+                        <p>Provide your personal information and submit your booking request.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="famous-sites">
+                <h2>Famous Tourist Sites in Tanzania</h2>
+                <div class="sites-grid">
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Mount Kilimanjaro">
+                        </div>
+                        <h3>Mount Kilimanjaro</h3>
+                        <p class="site-brief">Africa's highest peak at 5,895 meters offering breathtaking trekking adventures.</p>
+                        <p class="site-detailed">Mount Kilimanjaro is the tallest mountain in Africa and one of the most iconic natural landmarks in the world. Located in northeastern Tanzania, it stands alone above the surrounding plains at 5,895 meters (19,341 feet). The mountain features multiple trekking routes including Marangu, Machame, Lemosho, and Rongai, each offering unique experiences. Climbers traverse through five distinct climate zones from tropical rainforest to arctic conditions at the summit. The trek typically takes 5-7 days, and trekkers experience stunning scenery, diverse wildlife, and the magical sunrise over Africa from the peak. Whether you're a novice or experienced climber, Kilimanjaro offers an unforgettable adventure.</p>
+                    </div>
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Serengeti">
+                        </div>
+                        <h3>Serengeti National Park</h3>
+                        <p class="site-brief">Experience the great migration and witness the Big Five in their natural habitat.</p>
+                        <p class="site-detailed">The Serengeti is one of the most spectacular natural wonders of Africa, spanning 30,000 square kilometers across northern Tanzania. This vast ecosystem is famous for the annual Great Migration, where nearly 2 million wildebeest, zebras, and gazelles move in search of fresh pasture. The park is home to the Big Five (lion, leopard, elephant, buffalo, rhinoceros) and countless other species. The landscape varies from grasslands to rocky outcrops (kopjes), providing diverse habitats for wildlife. Best visited during the dry season (June-October), the Serengeti offers incredible safari experiences, wildlife photography opportunities, and a genuine connection to Africa's wild beauty. Multiple accommodation options range from budget camps to luxury lodges.</p>
+                    </div>
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Zanzibar">
+                        </div>
+                        <h3>Zanzibar Island</h3>
+                        <p class="site-brief">Tropical paradise with white-sand beaches and rich cultural heritage.</p>
+                        <p class="site-detailed">Zanzibar is a stunning tropical archipelago off the coast of Tanzania, famous for its pristine beaches, turquoise waters, and rich cultural heritage. The islands are known for their production of cloves and spices, earning them the nickname "Spice Islands." Stone Town, the historic heart of Zanzibar City, is a UNESCO World Heritage Site featuring narrow streets, ancient mosques, and traditional Arab architecture. Beautiful beaches dot the islands, perfect for swimming, snorkeling, and diving. Zanzibar offers unique experiences including spice tours, visit to the historic slave market, dolphin watching in Kizimkazi, and exploring coral reefs. The islands blend African, Arab, Indian, and European influences, creating a unique cultural melting pot. With tropical climate and year-round sunshine, Zanzibar is ideal for a relaxing beach vacation combined with cultural exploration.</p>
+                    </div>
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Ngorongoro Crater">
+                        </div>
+                        <h3>Ngorongoro Crater</h3>
+                        <p class="site-brief">World's largest unflooded crater with exceptional wildlife viewing.</p>
+                        <p class="site-detailed">The Ngorongoro Crater is one of the most spectacular natural phenomena in Africa and a UNESCO World Heritage Site. This volcanic caldera, measuring 260 square kilometers with walls 610 meters deep, is the world's largest unflooded crater. The crater floor hosts a self-contained ecosystem with an estimated 25,000 large animals including lions, elephants, buffalo, zebras, and wildebeest. The rim of the crater offers panoramic views stretching across to the Serengeti. Visitors can descend into the crater for game drives and experience incredible wildlife viewing opportunities without traveling far. The Ngorongoro Conservation Area also protects Maasai pastoral communities and their traditional way of life. The combination of geological significance, wildlife abundance, and cultural heritage makes it a must-visit destination. The best time to visit is year-round, though the dry season offers optimal wildlife viewing.</p>
+                    </div>
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Lake Tanganyika">
+                        </div>
+                        <h3>Lake Tanganyika</h3>
+                        <p class="site-brief">Africa's deepest lake offering water sports and peaceful beach getaways.</p>
+                        <p class="site-detailed">Lake Tanganyika is the world's second-largest freshwater lake by volume and Africa's deepest lake at 1,470 meters. Shared by Tanzania, Congo, Burundi, and Zambia, it spans 676 kilometers in length and offers pristine beaches and clear waters perfect for relaxation and water activities. The lake is home to over 1,000 fish species, many found nowhere else in the world, making it a paradise for aquarium enthusiasts and biologists. Activities include swimming, fishing, snorkeling, diving, and boat cruises. The nearby Gombe Stream National Park is famous as the location where Jane Goodall conducted her groundbreaking chimpanzee research. Local villages offer authentic cultural experiences and traditional crafts. Whether seeking adventure or peaceful relaxation, Lake Tanganyika provides a unique escape into nature with excellent accommodation options ranging from simple beach huts to comfortable resorts.</p>
+                    </div>
+                    <div class="site-card">
+                        <div class="site-image">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=250&fit=crop" alt="Tarangire">
+                        </div>
+                        <h3>Tarangire National Park</h3>
+                        <p class="site-brief">Known for massive elephant herds and scenic landscapes with fewer crowds.</p>
+                        <p class="site-detailed">Tarangire National Park, located in northern Tanzania, is named after the Tarangire River which runs through the park and is the vital water source for wildlife during the dry season. The park covers 2,850 square kilometers and is famous for hosting the largest concentration of elephants in Tanzania, with herds sometimes numbering over 2,000 individuals. In addition to elephants, the park supports lions, leopards, buffalo, giraffe, zebra, and over 500 bird species. The landscape features swamps, grasslands, and distinctive baobab trees, creating picturesque scenery especially during sunset. Tarangire offers a more intimate safari experience compared to the crowded Serengeti, making it perfect for wildlife photography and peaceful game viewing. The best time to visit is during the dry season (June-November) when wildlife congregates around the river. Various safari lodges and camps provide comfortable accommodation options for all budgets.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary" onclick="showFragment('destination')">Start Your Tour Planning</button>
+        </div>
+
+        <!-- DESTINATION FRAGMENT -->
+        <div class="fragment hidden" id="destination">
+            <h1>Choose Your Destination</h1>
+            <p class="section-subtitle">Select one or more destinations you wish to visit in Tanzania</p>
+
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Kilimanjaro" data-region="Northern Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Mount Kilimanjaro">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Mount Kilimanjaro</h3>
+                        <p><strong>Location:</strong> Northern Region, Moshi & Arusha</p>
+                        <p><strong>Altitude:</strong> 5,895 meters (19,341 feet)</p>
+                        <p><strong>Best Time:</strong> July - October (Dry Season)</p>
+                        <p><strong>Duration:</strong> 5-7 days trekking</p>
+                        <p class="description">Trek to Africa's highest peak. Kilimanjaro offers multiple routes (Marangu, Machame, Lemosho, Rongai) suitable for different fitness levels. Experience five distinct climate zones from tropical rainforest to arctic conditions. The sunrise from Uhuru Peak (the summit) is an unforgettable moment of achievement and natural beauty.</p>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Serengeti" data-region="Northern Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Serengeti">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Serengeti National Park</h3>
+                        <p><strong>Location:</strong> Northern Region</p>
+                        <p><strong>Size:</strong> 30,000 km² (11,500 sq mi)</p>
+                        <p><strong>Best Time:</strong> Year-round, peak in June-October</p>
+                        <p><strong>Wildlife:</strong> Big Five, over 500 species</p>
+                        <p class="description">Witness the annual Great Migration of nearly 2 million wildebeest, zebras, and gazelles. Perfect for safari and wildlife photography. Home to abundant lions, leopards, elephants, buffalo, and rhinoceros. The endless plains and diverse landscape provide incredible wildlife viewing experiences and unforgettable safari memories.</p>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Zanzibar" data-region="Coastal Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Zanzibar">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Zanzibar Island</h3>
+                        <p><strong>Location:</strong> Coastal Region, off mainland Tanzania</p>
+                        <p><strong>Climate:</strong> Tropical, warm year-round</p>
+                        <p><strong>Best Time:</strong> December - April (warm and dry)</p>
+                        <p><strong>Highlights:</strong> Beaches, culture, water sports</p>
+                        <p class="description">Paradise beaches with turquoise waters and white sand. Explore UNESCO Stone Town with its historic Arabic architecture and rich cultural heritage. Discover the famous "Spice Islands" through tours. Enjoy water activities like snorkeling, diving, swimming, and boat cruises. Visit local markets, interact with Maasai communities, and experience the unique blend of African, Arab, Indian, and European cultures.</p>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Ngorongoro" data-region="Northern Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Ngorongoro Crater">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Ngorongoro Crater</h3>
+                        <p><strong>Location:</strong> Northern Region, between Arusha and Serengeti</p>
+                        <p><strong>Depth:</strong> 610 meters (2,000 feet)</p>
+                        <p><strong>Best Time:</strong> Year-round</p>
+                        <p><strong>Wildlife:</strong> 25,000+ large animals</p>
+                        <p class="description">World's largest unflooded volcanic crater - a UNESCO World Heritage Site. The crater contains a self-contained ecosystem with 25,000 large animals including lions, elephants, buffalo, and wildebeest. Spectacular views from the rim extending to the Serengeti. Descend into the crater for intimate wildlife viewing. Also protects Maasai communities and their traditional pastoral lifestyle.</p>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Lake Tanganyika" data-region="Western Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Lake Tanganyika">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Lake Tanganyika</h3>
+                        <p><strong>Location:</strong> Western Region, shared with Congo, Burundi, Zambia</p>
+                        <p><strong>Depth:</strong> 1,470 meters (4,823 feet) - Africa's deepest</p>
+                        <p><strong>Length:</strong> 676 kilometers (420 miles)</p>
+                        <p><strong>Best Time:</strong> May - October</p>
+                        <p class="description">Africa's deepest lake and world's second-largest freshwater lake. Home to over 1,000 unique fish species found nowhere else. Perfect for water sports including swimming, fishing, snorkeling, and diving. Visit nearby Gombe Stream National Park where Jane Goodall studied chimpanzees. Enjoy authentic village experiences and peaceful beach relaxation with comfortable accommodation options.</p>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" class="destination-checkbox" value="Tarangire" data-region="Northern Region">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" alt="Tarangire">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Tarangire National Park</h3>
+                        <p><strong>Location:</strong> Northern Region, south of Arusha</p>
+                        <p><strong>Size:</strong> 2,850 km² (1,100 sq mi)</p>
+                        <p><strong>Notable:</strong> Largest elephant herds in Tanzania</p>
+                        <p><strong>Best Time:</strong> June - November (dry season)</p>
+                        <p class="description">Named after the Tarangire River, the lifeblood of the park during dry season. Home to the largest concentration of elephants - sometimes herds of over 2,000. Excellent wildlife viewing with lions, leopards, buffalo, giraffe, zebra, and 500+ bird species. Scenic landscape with distinctive baobab trees. More intimate safari experience compared to Serengeti - ideal for wildlife photography and peaceful game viewing.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="selected-destinations">
+                <h3>Your Selected Destinations:</h3>
+                <div id="selected-dest-list" class="selected-list">
+                    <p class="placeholder">No destinations selected yet</p>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="showFragment('home')">Back</button>
+                <button class="btn btn-primary" id="next-hotel-btn" onclick="goToHotels()" disabled>Continue to Hotels</button>
+            </div>
+        </div>
+
+        <!-- HOTELS FRAGMENT -->
+        <div class="fragment hidden" id="hotel">
+            <h1>Find Your Hotel</h1>
+            <p class="section-subtitle">Hotels available in your selected destinations, sorted by budget. You can select multiple hotels for different parts of your journey.</p>
+
+            <div class="hotel-filter">
+                <label for="budget-filter">Filter by Budget:</label>
+                <select id="budget-filter" onchange="filterHotels()">
+                    <option value="">All Budgets</option>
+                    <option value="budget">Budget Friendly</option>
+                    <option value="mid">Mid-Range</option>
+                    <option value="luxury">Luxury</option>
+                </select>
+            </div>
+
+            <div id="hotels-container" class="hotels-grid">
+                <!-- Hotels will be populated by JavaScript -->
+            </div>
+
+            <div class="selected-hotels">
+                <h3>Your Selected Hotels:</h3>
+                <div id="selected-hotels-list" class="selected-list">
+                    <p class="placeholder">No hotels selected yet</p>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="showFragment('destination')">Back</button>
+                <button class="btn btn-primary" id="next-service-btn" onclick="goToServices()" disabled>Continue to Services</button>
+            </div>
+        </div>
+
+        <!-- TOUR SERVICES FRAGMENT -->
+        <div class="fragment hidden" id="service">
+            <h1>Select Your Tour Services</h1>
+            <p class="section-subtitle">Choose the level of service for your tour experience</p>
+
+            <div class="services-grid">
+                <div class="service-card" data-level="low" onclick="selectService(this)">
+                    <div class="service-icon">💰</div>
+                    <h3>Low Budget</h3>
+                    <div class="service-price">$500 - $1,000</div>
+                    <ul class="service-list">
+                        <li>✓ Basic transportation</li>
+                        <li>✓ Standard meals</li>
+                        <li>✓ Group tours</li>
+                        <li>✓ Basic accommodation</li>
+                        <li>✓ Park entry fees</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-level="mid" onclick="selectService(this)">
+                    <div class="service-icon">⭐</div>
+                    <h3>Mid-Range</h3>
+                    <div class="service-price">$1,000 - $2,500</div>
+                    <ul class="service-list">
+                        <li>✓ Comfortable transportation</li>
+                        <li>✓ Quality meals</li>
+                        <li>✓ Small group tours</li>
+                        <li>✓ Good accommodation</li>
+                        <li>✓ Professional guides</li>
+                        <li>✓ Water activities</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-level="luxury" onclick="selectService(this)">
+                    <div class="service-icon">👑</div>
+                    <h3>Luxury</h3>
+                    <div class="service-price">$2,500 - $5,000+</div>
+                    <ul class="service-list">
+                        <li>✓ Premium transportation</li>
+                        <li>✓ Fine dining</li>
+                        <li>✓ Private guides</li>
+                        <li>✓ Luxury accommodation</li>
+                        <li>✓ VIP experiences</li>
+                        <li>✓ All activities included</li>
+                        <li>✓ Personal assistant</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="selected-service" class="selected-service">
+                <p class="placeholder">Select a service level to continue</p>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="showFragment('hotel')">Back</button>
+                <button class="btn btn-primary" id="next-budget-btn" onclick="showFragment('budget')" disabled>Continue to Budget</button>
+            </div>
+        </div>
+
+        <!-- BUDGET FRAGMENT -->
+        <div class="fragment hidden" id="budget">
+            <h1>Calculate Your Budget</h1>
+            <p class="section-subtitle">Enter your travel details to calculate total cost</p>
+
+            <div class="budget-form">
+                <div class="form-group">
+                    <label for="num-people">Number of People:</label>
+                    <input type="number" id="num-people" min="1" max="20" value="1" onchange="calculateBudget()" onkeyup="calculateBudget()">
+                    <small>Select how many people are traveling</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="num-nights">Number of Nights:</label>
+                    <input type="number" id="num-nights" min="1" max="30" value="1" onchange="calculateBudget()" onkeyup="calculateBudget()">
+                    <small>Select the duration of your stay</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Selected Hotel:</label>
+                    <input type="text" id="selected-hotel-display" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Service Level:</label>
+                    <input type="text" id="selected-service-display" disabled>
+                </div>
+            </div>
+
+            <div class="budget-breakdown">
+                <h3>Budget Breakdown</h3>
+                <div class="breakdown-item">
+                    <span>Hotel per night:</span>
+                    <span id="hotel-cost">$0</span>
+                </div>
+                <div class="breakdown-item">
+                    <span>Service per person per night:</span>
+                    <span id="service-cost">$0</span>
+                </div>
+                <div class="breakdown-item">
+                    <span>Park/Activity fees (estimated):</span>
+                    <span id="activity-cost">$0</span>
+                </div>
+                <div class="breakdown-item total">
+                    <span>TOTAL BUDGET:</span>
+                    <span id="total-budget">$0</span>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" onclick="showFragment('service')">Back</button>
+                <button class="btn btn-primary" id="next-book-btn" onclick="showFragment('book')">Continue to Booking</button>
+            </div>
+        </div>
+
+        <!-- BOOKING FRAGMENT -->
+        <div class="fragment hidden" id="book">
+            <h1>Complete Your Booking</h1>
+            <p class="section-subtitle">Enter your information to finalize your tour booking</p>
+
+            <form id="booking-form" class="booking-form" onsubmit="submitBooking(event)">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name: <span class="required">*</span></label>
+                            <input type="text" id="first-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name: <span class="required">*</span></label>
+                            <input type="text" id="last-name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address: <span class="required">*</span></label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number: <span class="required">*</span></label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Country of Origin: <span class="required">*</span></label>
+                        <input type="text" id="country" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City: <span class="required">*</span></label>
+                        <input type="text" id="city" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Travel Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="arrival-date">Expected Arrival Date: <span class="required">*</span></label>
+                        <input type="date" id="arrival-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-requests">Special Requests / Preferences:</label>
+                        <textarea id="special-requests" rows="4" placeholder="Any special dietary needs, accessibility requirements, or preferences..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="payment-method">Preferred Payment Method:</label>
+                        <select id="payment-method">
+                            <option value="">Select payment method</option>
+                            <option value="credit-card">Credit Card</option>
+                            <option value="bank-transfer">Bank Transfer</option>
+                            <option value="mobile-money">Mobile Money</option>
+                            <option value="cash">Cash Payment</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="booking-summary">
+                    <h3>Booking Summary</h3>
+                    <div class="summary-item">
+                        <span>Selected Destinations:</span>
+                        <span id="summary-destinations">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Hotel:</span>
+                        <span id="summary-hotel">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Service Level:</span>
+                        <span id="summary-service">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Number of People:</span>
+                        <span id="summary-people">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Number of Nights:</span>
+                        <span id="summary-nights">-</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>TOTAL COST:</span>
+                        <span id="summary-total">$0</span>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the terms and conditions and privacy policy <span class="required">*</span></label>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="btn btn-secondary" onclick="showFragment('budget')">Back</button>
+                    <button type="submit" class="btn btn-success">Complete Booking</button>
+                </div>
+            </form>
+
+            <div id="booking-success" class="booking-success hidden">
+                <div class="success-message">
+                    <h2>✓ Booking Confirmed!</h2>
+                    <p>Your tour booking has been successfully submitted.</p>
+                    <p>Confirmation details have been sent to your email.</p>
+                    <p>Our team will contact you shortly to finalize the arrangements.</p>
+                    <button class="btn btn-primary" onclick="resetAndHome()">Start New Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 TOURISM CONNECT - Your Gateway to Tanzania's Beauty | All Rights Reserved</p>
+        <p>Email: info@tourismconnect.co.tz | Phone: +255 786 123 456</p>
+    </footer>
+
+    <script src="tourism.js"></script>
+</body>
+</html>
